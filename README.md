@@ -14,4 +14,4 @@ Passionate about building projects, exploring new technologies, and solving real
 
 ### 🛠️ Technologies & Tools
 
-![My Skills](https://skillicons.dev/icons?i=html5,css3,javascript,python,java,mysql,nodejs,angular,flask,django,react,flutter,firebase,git,tailwindcss,linux,mongodb,php,docker)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,python,java,mysql,nodejs,angular,flask,django,react,flutter,firebase,git,tailwindcss,linux,mongodb,php,docker)
