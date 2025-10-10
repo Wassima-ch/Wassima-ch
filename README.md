@@ -1,17 +1,11 @@
 ## Hi there 👋
 
-I’m a second-year Master’s student in Computer Engineering and a Full Stack Developer.  
-I enjoy building projects, exploring new technologies, and solving real-world problems.  
+I am **Ouassima CHAIRI ZRERMI**, a Master’s Student in Computer Engineering | Full Stack Developer.  
+Passionate about building projects, exploring new technologies, and solving real-world problems.  
 
-### 📌 Currently
-Working on personal Full Stack projects and improving my software development skills.  
-
-### 🌱 Learning
-New technologies and tools to strengthen my development expertise.  
-
-### 🤝 Open to
-Collaborations on innovative projects and meaningful software solutions.  
-
-### 📫 Connect with me
-[LinkedIn](https://www.linkedin.com/in/ouassima-chairi-zrermi-8a655b28a) | [Email](mailto:ouassimachairizrermi@gmail.com)
-
+- 🔭 I’m currently working on personal projects and improving my Full Stack development skills.  
+- 🌱 I’m currently learning new technologies and tools to strengthen my software development expertise.  
+- 👯 I’m looking to collaborate on innovative projects that make an impact.  
+- 💬 Ask me about programming, software development, and cybersecurity.  
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/ouassima-chairi-zrermi-8a655b28a) | [Email](mailto:ouassimachairizrermi@gmail.com)  
+- ⚡ Fun fact: I enjoy problem-solving and continuously learning new things in tech.
