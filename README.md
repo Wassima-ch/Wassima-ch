@@ -3,11 +3,9 @@
 I am **Ouassima CHAIRI ZRERMI**, a Master’s Student in Computer Engineering | Full Stack Developer.  
 Passionate about building projects, exploring new technologies, and solving real-world problems.
 
----
-
 ### 🛠️ Technologies & Tools
 
-![My Skills](https://skillicons.dev/icons?i=vim,archlinux,blender,vscode,docker,bash,emacs,svn,grafana,git,tailwindcss,ansible,kubernetes,linux,nodejs,photoshop,postman,gimp)
+![My Skills](https://skillicons.dev/icons?i=python,java,mysql,nodejs,angular,flask,django,react,git,tailwindcss,linux,flutter,mongodb,php,docker)
 
 ---
 
