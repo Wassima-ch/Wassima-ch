@@ -14,7 +14,7 @@ Passionate about building projects, exploring new technologies, and solving real
 
 ### 🛠️ Technologies & Tools
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,flask,django,flutter,firebase,git,tailwindcss,linux,mongodb,php,docker,powerbi,qt)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,sass,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,docker,qt,vscode,idea)
 
 ---
 
@@ -22,9 +22,11 @@ Passionate about building projects, exploring new technologies, and solving real
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ouassima-chairi-zrermi-8a655b28a" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
+    <!-- This icon uses skillicons.dev to perfectly match your tech bar -->
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:ouassimachairizrermi@gmail.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="Gmail" width="40" height="40"/>
+    <!-- This is a standard, clean icon for Gmail, sized to match -->
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/>
   </a>
 </p>
