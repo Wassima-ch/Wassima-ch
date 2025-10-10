@@ -14,7 +14,7 @@ Passionate about building projects, exploring new technologies, and solving real
 
 ### 🛠️ Technologies & Tools
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,sass,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,docker,qt,vscode,idea)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,docker,qt,vscode,idea)
 
 ---
 
@@ -27,6 +27,6 @@ Passionate about building projects, exploring new technologies, and solving real
   </a>
   <a href="mailto:ouassimachairizrermi@gmail.com" target="_blank" rel="noreferrer">
     <!-- This is a standard, clean icon for Gmail, sized to match -->
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/>
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
   </a>
 </p>
