@@ -13,8 +13,8 @@ Passionate about building projects, exploring new technologies, and solving real
 ---
 
 ### 🛠️ Technologies & Tools
-
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,docker,qt)
+Here are some technologies I've used across my academic and personal projects. While I'm stronger in some than others, I am always growing and continuously learning to improve my skills.
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,qt)
 
 ---
 
