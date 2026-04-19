@@ -16,8 +16,10 @@ Passionate about building projects, exploring new technologies, and solving real
 Here are some technologies I've used across my academic and personal projects. While I'm stronger in some than others, I am always growing and continuously learning to improve my skills.
 
 ![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,qt)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,python,java,mysql,sqlite,jquery,nodejs,express,angular,react,vite,flask,django,flutter,firebase,git,github,tailwindcss,linux,kali,mongodb,php,qt)
+
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
-![RPA](https://img.shields.io/badge/RPA-0052CC?style=for-the-badge&logoColor=white)
+![RPA](https://img.shields.io/badge/RPA-0052CC?style=for-the-badge&logo=robotframework&logoColor=white)
 ---
 
 ### 🤝 Connect with me
